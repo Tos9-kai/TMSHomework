@@ -30,18 +30,15 @@ public class Main {
 
         System.out.println("Задача 4");
         double i = 5.4;
-        double g = i * 10;
-        System.out.println(g);
-        a = (int) g % 10;
-        System.out.println(a);
-        int f = (a >= 5) ? (int) i + 1 : (int) i;
+        long f = Math.round(i);
         System.out.println(f);
 
         System.out.println("Задача 5");
         a = 21;
         b = 8;
-        i = (double) a / b;
-        System.out.println(i);
+        n =  a / b;
+        d = a % b;
+        System.out.println(a + " / " + b + " = " + n + " и " + d + " в остатке");
 
         System.out.println("Задача 6");
         a = 1;
